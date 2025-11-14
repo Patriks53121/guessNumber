@@ -1,0 +1,32 @@
+.container{
+    padding-left: 38%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.stats{
+    padding-left: 100px;
+}
+.input{
+    padding: 8px;
+    border-radius: 2px;
+    border: 1px solid lightgray;
+}
+
+.button{
+    padding: 8px 12px;
+    background-color: forestgreen;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+.button:hover{
+    border: 1px solid darkgreen;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.button:active{
+    background-color: darkgreen;
+    padding: 6px 11px;
+    transition: 0.3s;
+}

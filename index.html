@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="gameContainer">
+            <h1>Guess the number</h1>
+            <label for="guessField">Guess a number between 1 and 100</label>
+            <div>
+                <input type="number" id="guessField" class="input" placeholder="Enter your guess">
+                <button id="guessButton" class="button">Guess</button>
+            </div>
+            <p id="result"></p>
+        </div>
+        <div class="stats">
+            <h2>Stats:</h2>
+            <p id="attemptCount">Attempt count: 0</p>
+            <div id="attempts">
+            </div>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
